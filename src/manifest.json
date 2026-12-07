@@ -1,0 +1,21 @@
+{
+  "manifest_version": 3,
+  "name": "Thunderbird Message Pane Auto-Hide",
+  "description": "Automatically hides the message pane when no message is selected.",
+  "version": "1.0.0",
+  "browser_specific_settings": {
+    "gecko": {
+      "id": "{d3ba4b6f-3221-43ad-969b-953ce8c0ac81}",
+      "strict_min_version": "161.0"
+    }
+  },
+  "permissions": [
+    "messagesRead",
+    "accountsRead"
+  ],
+  "background": {
+    "scripts": [
+      "background.js"
+    ]
+  }
+}
