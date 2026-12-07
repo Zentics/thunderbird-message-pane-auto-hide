@@ -19,7 +19,7 @@ The Manifest V3 extension consists of [manifest.json](src/manifest.json) and [ba
 Run this command from the repository root to build the installable XPI with Python 3.
 
 ```sh
-python3 -m zipfile -c thunderbird-message-pane-auto-hide.xpi src/manifest.json src/background.js
+python3 -m zipfile -c thunderbird-message-pane-auto-hide.xpi src/manifest.json src/background.js LICENSE
 ```
 
 [Thunderbird mailTabs API documentation](https://webextension-api.thunderbird.net/en/mv3/mailTabs.html)
@@ -38,3 +38,7 @@ The packaged XPI was loaded in Thunderbird 161.0 on Linux x86-64. Automated test
 | Rapid selection changes ending with an empty selection | The pane ended collapsed. |
 
 The tests loaded the XPI directly from the test profile’s extensions directory. Installation through the gear menu and rendering in a visible desktop session were not manually verified.
+
+## License
+
+Licensed under the [MIT License](LICENSE).

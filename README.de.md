@@ -17,7 +17,7 @@ Die Erweiterung klappt den integrierten Lesebereich zu, wenn keine Nachricht aus
 Das XPI lässt sich aus dem Projektordner mit Python neu packen:
 
 ```sh
-python3 -m zipfile -c thunderbird-message-pane-auto-hide.xpi src/manifest.json src/background.js
+python3 -m zipfile -c thunderbird-message-pane-auto-hide.xpi src/manifest.json src/background.js LICENSE
 ```
 
 [Thunderbird-Dokumentation zu mailTabs](https://webextension-api.thunderbird.net/en/mv3/mailTabs.html)
@@ -36,3 +36,7 @@ Die gepackte XPI war in Thunderbird 161.0 für Linux x86-64 aktiv. Der automatis
 | Schnelle Auswahlwechsel mit abschließend leerer Auswahl | Der Lesebereich endet eingeklappt. |
 
 Die Installation über das Zahnrad-Menü und die Darstellung auf einem sichtbaren Desktop wurden nicht manuell geprüft. Im Test wurde dieselbe XPI direkt im Erweiterungsverzeichnis des Testprofils geladen.
+
+## Lizenz
+
+Dieses Projekt steht unter der [MIT-Lizenz](LICENSE).
